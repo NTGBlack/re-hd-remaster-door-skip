@@ -18,7 +18,7 @@ The door scene used to hide the loading of the next room, so the mod never cuts 
 
 1. Back up your save (`Steam\userdata\<id>\304240\remote`).
 2. Steam → right-click the game → **Manage → Browse local files**.
-3. Copy `msvfw32.dll` from the archive into that folder (next to `bhd.exe`).
+3. Copy `msvfw32.dll` from the archive into that folder — the same folder as `bhd.exe` (the game's .exe).
 4. Start the game. That's it.
 
 Uninstall: delete `msvfw32.dll` (and the `NTGBlack` folder if you want).
@@ -51,7 +51,7 @@ Uninstall: delete `msvfw32.dll` (and the `NTGBlack` folder if you want).
 ข้ามฉากเปิดประตูระหว่างห้องใน Resident Evil HD Remaster (Steam, bhd.exe 1.1.0) · mod ฟรี ห้ามขาย
 พอห้องเดิมมืดลง จอจะดำค้างไว้ แล้วห้องถัดไปจะค่อย ๆ ขึ้นมา**ทันทีที่โหลดเสร็จ** (ประมาณ **2 วินาที แทน 7.5 วินาที**) ใช้ได้ทั้งประตู บันได และบันไดลิง ทั้ง Jill และ Chris
 ถ้าห้องยังโหลดไม่เสร็จ เกมจะรอจนโหลดเสร็จ (ถ้ารอนานกว่า 0.3 วินาที จะขึ้น "ยังโหลดพื้นที่ไม่เสร็จ…" กลางจอ)
-**ติดตั้ง:** สำรองเซฟก่อน → Steam → คลิกขวาที่เกม → Manage → Browse local files → ก็อป `msvfw32.dll` ไว้ข้าง `bhd.exe` → เปิดเกม
+**ติดตั้ง:** สำรองเซฟก่อน → Steam → คลิกขวาที่เกม → Manage → Browse local files → ก็อป `msvfw32.dll` ไว้ในโฟลเดอร์เดียวกับ `bhd.exe` (ไฟล์ .exe ของเกม) → เปิดเกม
 **วิธีใช้:** กด **Alt+D** เปิด / ปิด การข้ามฉากประตู (จำค่าไว้ เปิดเกมครั้งหน้าก็ยังเหมือนเดิม) · ไฟล์ตั้งค่า `NTGBlack\DoorSkip.ini` · log `NTGBlack\DoorSkip_log.txt`
 **ถอนการติดตั้ง:** ลบ `msvfw32.dll` (และโฟลเดอร์ `NTGBlack` ถ้าต้องการ)
 **ลองด้วย:** RE HD Remaster Cheat Menu — เมนูสูตรในเกม (Alt+O) รองรับจอย · [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/276) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-cheat-menu) · [เว็บไซต์](https://ntgblack.web.app/resident-evil-hd-remaster-cheats?lang=th)
