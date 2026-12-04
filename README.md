@@ -8,6 +8,8 @@ Skips the door-opening scenes between rooms. After the room fades out the screen
 
 The door scene used to hide the loading of the next room, so the mod never cuts the loading short: if the room is not loaded yet, the game waits for it and shows **"Area still loading…"** in the middle of the screen (only when the wait is longer than 0.3 s).
 
+![Before / after: at the door → black for a moment → next room](assets/rehd-door-skip-gallery.jpg)
+
 ## ⬇️ Download
 
 **[Latest release](https://github.com/NTGBlack/re-hd-remaster-door-skip/releases/latest)** or **[Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/282)**: `RE_HD_Remaster_Door_Skip_<version>.zip`. Check the SHA-256 in the release notes.
@@ -30,10 +32,12 @@ Uninstall: delete `msvfw32.dll` (and the `NTGBlack` folder if you want).
 - Settings: `NTGBlack\DoorSkip.ini` (`Enabled=1 / 0`)
 - Log: `NTGBlack\DoorSkip_log.txt` (one line per door — attach it to bug reports)
 
-## Works with
+## ➕ Also try (works together with Door Skip)
 
-- **[RE HD Remaster Cheat Menu](https://github.com/NTGBlack/re-hd-remaster-cheat-menu)** (`dinput8.dll`) — install both if you like.
-- **[RE HD Remaster แปลไทย](https://github.com/NTGBlack/re-hd-remaster-thai)** (`d3dx9_43.dll`) — messages are shown in Thai.
+| Mod | What it does | Links |
+|---|---|---|
+| **RE HD Remaster Cheat Menu** (`dinput8.dll`) | In-game cheat menu (Alt+O), controller support, 5 languages | [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/276) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-cheat-menu) · [Website](https://ntgblack.web.app/resident-evil-hd-remaster-cheats) |
+| **RE HD Remaster แปลไทย** (`d3dx9_43.dll`) | Thai translation of the whole game — Door Skip messages are then shown in Thai | [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/277) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-thai) · [Website](https://ntgblack.web.app/resident-evil-hd-remaster-thai) |
 
 ## Notes
 
@@ -50,7 +54,8 @@ Uninstall: delete `msvfw32.dll` (and the `NTGBlack` folder if you want).
 **ติดตั้ง:** สำรองเซฟก่อน → Steam → คลิกขวาที่เกม → Manage → Browse local files → ก็อป `msvfw32.dll` ไว้ข้าง `bhd.exe` → เปิดเกม
 **วิธีใช้:** กด **Alt+D** เปิด / ปิด การข้ามฉากประตู (จำค่าไว้ เปิดเกมครั้งหน้าก็ยังเหมือนเดิม) · ไฟล์ตั้งค่า `NTGBlack\DoorSkip.ini` · log `NTGBlack\DoorSkip_log.txt`
 **ถอนการติดตั้ง:** ลบ `msvfw32.dll` (และโฟลเดอร์ `NTGBlack` ถ้าต้องการ)
-ใช้ร่วมกับเมนูสูตร (RE HD Remaster Cheat Menu) และ mod แปลไทยของ NTGBlack ได้ · ไม่แก้ไฟล์ของเกม · เวอร์ชันเบต้า เจอประตูที่ทำงานแปลก ๆ แจ้งใน [Discord](https://discord.gg/U4ZAwR6mfP) พร้อมไฟล์ log
+**ลองด้วย:** RE HD Remaster Cheat Menu — เมนูสูตรในเกม (Alt+O) รองรับจอย · [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/276) · [GitHub](https://github.com/NTGBlack/re-hd-remaster-cheat-menu) · [เว็บไซต์](https://ntgblack.web.app/resident-evil-hd-remaster-cheats?lang=th)
+ใช้ร่วมกับ mod แปลไทย [RE HD Remaster แปลไทย](https://github.com/NTGBlack/re-hd-remaster-thai) ได้ (ข้อความของ Door Skip จะขึ้นเป็นภาษาไทย) · ไม่แก้ไฟล์ของเกม · เวอร์ชันเบต้า เจอประตูที่ทำงานแปลก ๆ แจ้งใน [Discord](https://discord.gg/U4ZAwR6mfP) พร้อมไฟล์ log
 
 ## Links
 
