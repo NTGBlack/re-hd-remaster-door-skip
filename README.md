@@ -1,0 +1,59 @@
+# RE HD Remaster Door Skip — skip the door scenes in Resident Evil HD Remaster
+
+![RE HD Remaster Door Skip](assets/rehd-door-skip-header.jpg)
+
+**For Resident Evil / biohazard HD REMASTER (Steam, bhd.exe 1.1.0) · Windows · single-player · beta · free mod, not for sale**
+
+Skips the door-opening scenes between rooms. After the room fades out the screen simply stays **black**, and the next room fades in **as soon as it is loaded**: about **2 s per door instead of 7.5 s**. Works for doors, stairs and ladders, as Jill and Chris.
+
+The door scene used to hide the loading of the next room, so the mod never cuts the loading short: if the room is not loaded yet, the game waits for it and shows **"Area still loading…"** in the middle of the screen (only when the wait is longer than 0.3 s).
+
+## ⬇️ Download
+
+**[Latest release](https://github.com/NTGBlack/re-hd-remaster-door-skip/releases/latest)** or **[Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/282)**: `RE_HD_Remaster_Door_Skip_<version>.zip`. Check the SHA-256 in the release notes.
+
+## Install
+
+1. Back up your save (`Steam\userdata\<id>\304240\remote`).
+2. Steam → right-click the game → **Manage → Browse local files**.
+3. Copy `msvfw32.dll` from the archive into that folder (next to `bhd.exe`).
+4. Start the game. That's it.
+
+Uninstall: delete `msvfw32.dll` (and the `NTGBlack` folder if you want).
+
+## Use
+
+| Key | |
+|---|---|
+| **Alt+D** | Door skip ON / OFF (shown in the middle of the screen). Your choice is saved and comes back next time. |
+
+- Settings: `NTGBlack\DoorSkip.ini` (`Enabled=1 / 0`)
+- Log: `NTGBlack\DoorSkip_log.txt` (one line per door — attach it to bug reports)
+
+## Works with
+
+- **[RE HD Remaster Cheat Menu](https://github.com/NTGBlack/re-hd-remaster-cheat-menu)** (`dinput8.dll`) — install both if you like.
+- **[RE HD Remaster แปลไทย](https://github.com/NTGBlack/re-hd-remaster-thai)** (`d3dx9_43.dll`) — messages are shown in Thai.
+
+## Notes
+
+- Only for bhd.exe 1.1.0 (Steam build 24426527). On another version the mod does nothing and says so in the log.
+- No game file is changed. The door's own end actions (sound, state) still run — the scene just plays in a few frames behind a black screen.
+- **Beta:** please report any door that behaves oddly (with the log) → [Discord](https://discord.gg/U4ZAwR6mfP) or the Issues tab.
+
+---
+
+### ภาษาไทย
+ข้ามฉากเปิดประตูระหว่างห้องใน Resident Evil HD Remaster (Steam, bhd.exe 1.1.0) · mod ฟรี ห้ามขาย
+พอห้องเดิมมืดลง จอจะดำค้างไว้ แล้วห้องถัดไปจะค่อย ๆ ขึ้นมา**ทันทีที่โหลดเสร็จ** (ประมาณ **2 วินาที แทน 7.5 วินาที**) ใช้ได้ทั้งประตู บันได และบันไดลิง ทั้ง Jill และ Chris
+ถ้าห้องยังโหลดไม่เสร็จ เกมจะรอจนโหลดเสร็จ (ถ้ารอนานกว่า 0.3 วินาที จะขึ้น "ยังโหลดพื้นที่ไม่เสร็จ…" กลางจอ)
+**ติดตั้ง:** สำรองเซฟก่อน → Steam → คลิกขวาที่เกม → Manage → Browse local files → ก็อป `msvfw32.dll` ไว้ข้าง `bhd.exe` → เปิดเกม
+**วิธีใช้:** กด **Alt+D** เปิด / ปิด การข้ามฉากประตู (จำค่าไว้ เปิดเกมครั้งหน้าก็ยังเหมือนเดิม) · ไฟล์ตั้งค่า `NTGBlack\DoorSkip.ini` · log `NTGBlack\DoorSkip_log.txt`
+**ถอนการติดตั้ง:** ลบ `msvfw32.dll` (และโฟลเดอร์ `NTGBlack` ถ้าต้องการ)
+ใช้ร่วมกับเมนูสูตร (RE HD Remaster Cheat Menu) และ mod แปลไทยของ NTGBlack ได้ · ไม่แก้ไฟล์ของเกม · เวอร์ชันเบต้า เจอประตูที่ทำงานแปลก ๆ แจ้งใน [Discord](https://discord.gg/U4ZAwR6mfP) พร้อมไฟล์ log
+
+## Links
+
+🟠 [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/282) · 🌐 [Website](https://ntgblack.web.app/resident-evil-hd-door-skip) · 💬 [Discord](https://discord.gg/U4ZAwR6mfP) · 🧡 [Ko-fi](https://ko-fi.com/ntgblack)
+
+Not affiliated with CAPCOM. Uses MinHook (BSD-2-Clause). Mod source is not published.
